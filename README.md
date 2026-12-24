@@ -2,41 +2,30 @@
 
 # Hi, I'm Vishal Pandey 👋
 
-**Exploring data with Python and turning it into clear insights**
+**Data analysis, machine learning and small Python apps**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### 🎬 [Netflix Data Exploration and Visualisation](https://github.com/Vishalpandey328/Netflix-Data_Exploration_and_Visualisation)
-
-An analysis of **8,807 Netflix titles** to explore what to produce and how content differs by country.
-
-- Cleaned the data and split multi-value fields such as country and cast
-- Compared movies and TV shows across countries and years
-- Turned the findings into plain-language recommendations
-
-## 🛠️ What I Work With
-
-| Area | Tools |
-|---|---|
-| Language | Python |
-| Data analysis | Pandas, NumPy |
-| Visualisation | Matplotlib, Seaborn |
-| Environment | Jupyter Notebook |
-
----
+| Project | What it does | Tools |
+|---|---|---|
+| 🎬 [Netflix EDA](https://github.com/Vishalpandey328/Netflix-Data_Exploration_and_Visualisation) | Explores 8,807 titles to suggest what to produce | Pandas, Seaborn |
+| 🛒 [Olist Product Analytics](https://github.com/Vishalpandey328/Olist_Product_Analytics) | Studies orders, customers and delivery in Brazilian e-commerce | Pandas, Matplotlib |
+| 📰 [FlipItNews NLP](https://github.com/Vishalpandey328/FlipNews_NLP) | Classifies news articles by category | NLTK, scikit-learn |
+| ✨ [AI Website Summarizer](https://github.com/Vishalpandey328/AI-summeriser) | Turns a web page into bullet points | Gradio, Groq API |
+| 🏦 [Loan Approval API](https://github.com/Vishalpandey328/Flask-2025) | Serves a loan approval model | Flask |
 
 <div align="center">
 
-⭐ Thanks for visiting. Have a look at my projects!
+⭐ Thanks for visiting!
 
 </div>
